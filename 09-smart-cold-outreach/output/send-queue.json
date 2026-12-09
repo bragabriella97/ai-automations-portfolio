@@ -1,0 +1,23 @@
+[
+  {
+    "to": "amara@hearthandwick.example",
+    "subject": "fig and cedar, top spot",
+    "body": "Hi Amara,\n\nTop spot in the Homes & Living gift guide, and orders tripled since. I also read the part about answering wholesale emails at 6am.\n\nThat early inbox is a job that can run by itself: each wholesale order read, confirmed to the shop and added to your order sheet, with only the unusual ones left for you or your new operations assistant.\n\nWould a two minute video of how that would look for Hearth & Wick be useful?\n\nGabriella",
+    "send_at": "2026-12-10T09:00:00+00:00",
+    "timezone": "Europe/London"
+  },
+  {
+    "to": "sofia@verdepilates.example",
+    "subject": "three timetables, one front desk",
+    "body": "Hi Sofia,\n\nA third Verde studio opening in March, congratulations. You mentioned the open question of how one front desk team handles three timetables.\n\nThree timetables can run from one place: members book, swap and join waitlists on their own, and the front desk only sees what needs a person.\n\nIs the front desk set up something you are already working on, or still open?\n\nGabriella",
+    "send_at": "2026-12-10T09:07:00+00:00",
+    "timezone": "Europe/Lisbon"
+  },
+  {
+    "to": "rachel@seoulkitchen.example",
+    "subject": "pauses, skips and allergies",
+    "body": "Hi Rachel,\n\nWeekly subscriptions in January, plus the city grant to expand your delivery area. You said the open part is pauses, skips and allergies without a spreadsheet meltdown.\n\nThat part can run by itself: each customer pauses or skips from a link, allergies stay attached to her subscription, and every delivery day your kitchen gets one clean prep list and route.\n\nWant me to sketch how that would work with your three delivery days?\n\nGabriella",
+    "send_at": "2026-12-10T09:14:00+00:00",
+    "timezone": "Europe/Dublin"
+  }
+]

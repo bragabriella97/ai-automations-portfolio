@@ -1,0 +1,7 @@
+email,first_name,last_name,company,lifecycle_stage,lead_status,last_outreach,signal_used,next_action,next_action_date
+amara@hearthandwick.example,Amara,Okafor,Hearth & Wick,lead,attempted to contact,2026-12-10,LinkedIn post 2026-12-06,follow up if no reply,2026-12-16
+sofia@verdepilates.example,Sofia,Marchetti,Verde Pilates,lead,attempted to contact,2026-12-10,LinkedIn post 2026-11-27,follow up if no reply,2026-12-16
+claire@atelierlune.example,Claire,Dubois,Atelier Lune,lead,new,,,"skipped: no fresh signal (newest is 70 days old), look again 23 Dec",
+nadia@brightpathtutors.example,Nadia,Rahman,Brightpath Tutors,lead,contacted,2026-11-19,,"skipped: contacted 20 days ago, wait until 17 Feb",
+emma@nordicnest.example,Emma,Lindqvist,Nordic Nest Interiors,lead,unqualified,2026-06-10,,skipped: do not contact,
+rachel@seoulkitchen.example,Rachel,Kim,Seoul Kitchen Meal Prep,lead,attempted to contact,2026-12-10,LinkedIn post 2026-12-05,follow up if no reply,2026-12-16

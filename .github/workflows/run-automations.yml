@@ -59,6 +59,10 @@ jobs:
         run: python 08-agency-operations/run.py
         continue-on-error: true
 
+      - name: 09 Smart Cold Outreach
+        run: python 09-smart-cold-outreach/run.py
+        continue-on-error: true
+
       - name: Save results to the repository
         run: |
           git config user.name "automation-bot"

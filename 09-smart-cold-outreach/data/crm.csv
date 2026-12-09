@@ -1,0 +1,3 @@
+email,first_name,last_name,company,lifecycle_stage,lead_status,last_outreach,do_not_contact
+nadia@brightpathtutors.example,Nadia,Rahman,Brightpath Tutors,lead,contacted,2026-11-19,no
+emma@nordicnest.example,Emma,Lindqvist,Nordic Nest Interiors,lead,unqualified,2026-06-10,yes

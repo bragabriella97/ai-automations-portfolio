@@ -1,0 +1,55 @@
+[
+  {
+    "name": "Amara Okafor", "email": "amara@hearthandwick.example", "company": "Hearth & Wick", "timezone": "Europe/London",
+    "about": "Hand-poured candle brand, sells online and to 40 gift shops.",
+    "linkedin_posts": [
+      {"date": "2026-12-06", "text": "Since the gift guide feature our orders have tripled. I'm packing boxes until midnight and answering wholesale emails at 6am. Hiring our first operations assistant in January, if you know someone great, send them my way."},
+      {"date": "2026-10-02", "text": "Five years of Hearth & Wick today. Started in my kitchen."}
+    ],
+    "news": [
+      {"date": "2026-12-04", "source": "Homes & Living Magazine", "headline": "The 25 best gifts under 50 this Christmas", "snippet": "Hearth & Wick's fig and cedar candle takes the top spot in our gift guide."}
+    ]
+  },
+  {
+    "name": "Sofia Marchetti", "email": "sofia@verdepilates.example", "company": "Verde Pilates", "timezone": "Europe/Lisbon",
+    "about": "Two reformer Pilates studios, around 600 members.",
+    "linkedin_posts": [
+      {"date": "2026-11-27", "text": "Big news: Verde is opening a third studio in March! Now the fun part, finding instructors, and figuring out how one front desk team handles three timetables."}
+    ],
+    "news": []
+  },
+  {
+    "name": "Claire Dubois", "email": "claire@atelierlune.example", "company": "Atelier Lune", "timezone": "Europe/Paris",
+    "about": "Made-to-measure bridal atelier.",
+    "linkedin_posts": [
+      {"date": "2026-09-30", "text": "Our autumn collection is here."}
+    ],
+    "news": []
+  },
+  {
+    "name": "Nadia Rahman", "email": "nadia@brightpathtutors.example", "company": "Brightpath Tutors", "timezone": "Europe/London",
+    "about": "Tutoring agency, 30 tutors, primary and secondary.",
+    "linkedin_posts": [
+      {"date": "2026-12-07", "text": "Exam season means 200 messages a day about rescheduling. Is there a better way?"}
+    ],
+    "news": []
+  },
+  {
+    "name": "Emma Lindqvist", "email": "emma@nordicnest.example", "company": "Nordic Nest Interiors", "timezone": "Europe/Stockholm",
+    "about": "Interior design studio.",
+    "linkedin_posts": [
+      {"date": "2026-12-05", "text": "Just wrapped our biggest project of the year."}
+    ],
+    "news": []
+  },
+  {
+    "name": "Rachel Kim", "email": "rachel@seoulkitchen.example", "company": "Seoul Kitchen Meal Prep", "timezone": "Europe/Dublin",
+    "about": "Korean meal prep delivery in Dublin, one kitchen, 3 delivery days a week.",
+    "linkedin_posts": [
+      {"date": "2026-12-05", "text": "Launching weekly subscriptions in January! No more ordering every Sunday night. Still working out how we'll handle pauses, skips and allergies without a spreadsheet meltdown."}
+    ],
+    "news": [
+      {"date": "2026-12-01", "source": "Dublin Business Post", "headline": "Six food start-ups win city innovation grants", "snippet": "Seoul Kitchen Meal Prep receives a 15,000 euro grant to expand its delivery area."}
+    ]
+  }
+]
