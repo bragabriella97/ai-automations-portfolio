@@ -20,6 +20,7 @@ Every automation here is real, working code. Each one was run on sample data and
 | 07 | [LinkedIn Outreach Engine](07-linkedin-outreach) | 30 day personalised sequence that stops on a no and alerts on a yes | [campaign](07-linkedin-outreach/output/campaign.md) |
 | 08 | [Agency Operations Engine](08-agency-operations) | One intake form per deal: scope, owners, dates around the team's real load, invoices, kickoff email | [board](08-agency-operations/output/board.md) |
 | 09 | [Smart Cold Outreach](09-smart-cold-outreach) | One email per prospect, only on a fresh signal, fact-checked, logged in the CRM | [run](09-smart-cold-outreach/output/run.md) |
+| 10 | [Social Media Octopus](10-social-media-octopus) | One idea bank to finished carousels in the owner's own Claude Design template, plus LinkedIn posts, one approval | [review](10-social-media-octopus/output/review.md) |
 
 ## How I build
 

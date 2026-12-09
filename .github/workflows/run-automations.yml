@@ -63,6 +63,12 @@ jobs:
         run: python 09-smart-cold-outreach/run.py
         continue-on-error: true
 
+      - name: 10 Social Media Octopus
+        run: |
+          npm install --prefix 10-social-media-octopus
+          python 10-social-media-octopus/run.py
+        continue-on-error: true
+
       - name: Save results to the repository
         run: |
           git config user.name "automation-bot"

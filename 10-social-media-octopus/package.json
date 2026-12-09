@@ -1,0 +1,7 @@
+{
+  "name": "social-media-octopus-render",
+  "private": true,
+  "type": "module",
+  "description": "Renders the carousel into the owner's Claude Design template. Uses the Chrome already installed.",
+  "dependencies": { "puppeteer-core": "^24.0.0" }
+}

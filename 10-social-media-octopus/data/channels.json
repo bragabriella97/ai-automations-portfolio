@@ -1,0 +1,44 @@
+{
+  "ideas_per_run": 1,
+  "reuse_after_days": 60,
+  "limits": {
+    "slides_min": 4,
+    "slides_max": 6,
+    "title_words": 4,
+    "hook_words": 12,
+    "body_words": 32,
+    "close_words": 26,
+    "label_chars": 16,
+    "cover_title_words": 6,
+    "caption_chars": 600,
+    "hashtags_max": 5,
+    "linkedin_chars": 1300
+  },
+  "slots": {
+    "instagram": {
+      "days": [
+        "Wed"
+      ],
+      "time": "12:00"
+    },
+    "linkedin": {
+      "days": [
+        "Tue",
+        "Thu"
+      ],
+      "time": "09:00"
+    }
+  },
+  "already_scheduled": [
+    {
+      "channel": "linkedin",
+      "at": "2026-09-22T09:00",
+      "what": "her own post, already written"
+    },
+    {
+      "channel": "linkedin",
+      "at": "2026-09-24T09:00",
+      "what": "her own post, already written"
+    }
+  ]
+}
