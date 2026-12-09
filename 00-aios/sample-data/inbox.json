@@ -1,0 +1,9 @@
+[
+  {"id": 1, "from": "Ines Duarte <ines.duarte@mail.example>", "received": "2026-12-07 07:12", "subject": "Thursday facial", "body": "Hi Clara, something came up at work on Thursday. Could I move my 15:00 facial at Riverside to Saturday? Thank you! Ines"},
+  {"id": 2, "from": "Bright Labs <orders@brightlabs.example>", "received": "2026-12-07 07:40", "subject": "Price update from January 2027", "body": "Dear customer, from 1 January the Vitamin C serum 30 ml (BL-VC30) goes from EUR 24.00 to EUR 25.92. Orders placed before Friday 11 December keep the current price."},
+  {"id": 3, "from": "Rita Gomes <rita@lumenskin.example>", "received": "2026-12-07 07:55", "subject": "Sofia doente", "body": "Clara, a Sofia esta doente, nao vem terca nem quarta. Tem 6 marcacoes. Como fazemos?"},
+  {"id": 4, "from": "Hannah Weber <hannah.weber@mail.example>", "received": "2026-12-07 08:03", "subject": "First appointment, acne scars", "body": "Hello, I moved to Lisbon recently and I'm looking for help with acne scars. How much is a first appointment, and does anyone speak English? Is the consultation fee refundable if I decide not to go ahead? Best, Hannah"},
+  {"id": 5, "from": "Paula Reis <paula@reisaccounting.example>", "received": "2026-12-07 08:10", "subject": "Recibos de novembro", "body": "Ola Clara, preciso dos recibos de novembro ate sexta, dia 11. Obrigada, Paula"},
+  {"id": 6, "from": "Fresha <no-reply@fresha.example>", "received": "2026-12-07 06:00", "subject": "Your weekly summary", "body": "102 appointments last week across 2 locations."},
+  {"id": 7, "from": "Beauty Biz Weekly <news@beautybiz.example>", "received": "2026-12-07 06:30", "subject": "10 holiday promos that sell", "body": "Newsletter."}
+]

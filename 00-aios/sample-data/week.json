@@ -1,0 +1,17 @@
+{
+  "period": "30 Nov to 5 Dec 2026",
+  "this_week": {
+    "Downtown":  {"bookings": 58, "no_shows": 3, "new_clients": 7, "revenue_services": 4180, "revenue_products": 620},
+    "Riverside": {"bookings": 44, "no_shows": 5, "new_clients": 4, "revenue_services": 3020, "revenue_products": 310}
+  },
+  "last_week": {
+    "Downtown":  {"bookings": 55, "no_shows": 2, "new_clients": 5, "revenue_services": 3950, "revenue_products": 580},
+    "Riverside": {"bookings": 47, "no_shows": 2, "new_clients": 6, "revenue_services": 3240, "revenue_products": 290}
+  },
+  "stock": [
+    {"product": "Vitamin C serum 30 ml", "supplier": "Bright Labs", "on_hand": 4, "reorder_at": 6},
+    {"product": "Glycolic peel 20%", "supplier": "Bright Labs", "on_hand": 3, "reorder_at": 3},
+    {"product": "Gentle cleanser 500 ml", "supplier": "PureSkin Supply", "on_hand": 9, "reorder_at": 4},
+    {"product": "Sheet masks (box of 50)", "supplier": "PureSkin Supply", "on_hand": 1, "reorder_at": 2}
+  ]
+}

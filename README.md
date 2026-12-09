@@ -2,12 +2,15 @@
 
 Hi, I'm **Gabriella Braga**, an automation and AI consultant. I build systems that take repetitive work off small teams: email, documents, research, reporting and content.
 
+The centrepiece is [**00 · AIOS**](00-aios), an operating system for a small business that brings the other automations together in one place that belongs to the owner.
+
 Every automation here is real, working code. Each one was run on sample data and the results are saved in its `output/` folder, so you can see exactly what it produced. A GitHub Actions workflow runs them all again with one click.
 
 ## Automations
 
 | # | Automation | What it does | Latest result |
 |---|---|---|---|
+| 00 | [**AIOS, AI Operating System**](00-aios) | Runs a whole small business from one place: one command per process, memory of every decision, learns from every correction | [what you can ask](00-aios/output/what-you-can-ask.md) |
 | 01 | [Inbox Zero Agent](01-inbox-zero-agent) | Triages every email and drafts replies for approval | [triage](01-inbox-zero-agent/output/triage.md) |
 | 02 | [Document Data Extraction](02-document-data-extraction) | Turns PDF invoices and receipts into clean rows | [extracted](02-document-data-extraction/output/extracted.md) |
 | 03 | [Lead Enrichment Intelligence](03-lead-enrichment) | Reads a lead's website and writes a fit score and pitch angle | [enriched](03-lead-enrichment/output/enriched.md) |

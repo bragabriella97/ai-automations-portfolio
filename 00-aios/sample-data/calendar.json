@@ -1,0 +1,14 @@
+{
+  "free_slots": {
+    "Riverside": ["Sat 12 Dec 10:00", "Sat 12 Dec 12:30", "Sat 12 Dec 14:30"],
+    "Downtown":  ["Wed 9 Dec 11:00", "Thu 10 Dec 09:30", "Fri 11 Dec 16:00"]
+  },
+  "bookings_with_sofia": [
+    {"day": "Tue 8 Dec", "time": "10:00", "client": "M. Alves", "service": "Signature facial"},
+    {"day": "Tue 8 Dec", "time": "11:30", "client": "R. Costa", "service": "Chemical peel"},
+    {"day": "Tue 8 Dec", "time": "15:00", "client": "T. Ferreira", "service": "Signature facial"},
+    {"day": "Wed 9 Dec", "time": "09:30", "client": "A. Martins", "service": "Signature facial"},
+    {"day": "Wed 9 Dec", "time": "13:00", "client": "L. Sousa", "service": "Chemical peel"},
+    {"day": "Wed 9 Dec", "time": "17:00", "client": "C. Ribeiro", "service": "Signature facial"}
+  ]
+}
