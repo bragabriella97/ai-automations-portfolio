@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Discovery workshop",
+    "assignee": "Ana",
+    "time_estimate_hours": 6,
+    "start_date": "2027-01-04",
+    "due_date": "2027-01-15",
+    "list": "Juniper Bookkeeping"
+  },
+  {
+    "name": "HubSpot set up",
+    "assignee": "Mei",
+    "time_estimate_hours": 14,
+    "start_date": "2027-01-18",
+    "due_date": "2027-01-29",
+    "list": "Juniper Bookkeeping"
+  },
+  {
+    "name": "60 clients moved into HubSpot",
+    "assignee": "Mei",
+    "time_estimate_hours": 6,
+    "start_date": "2027-01-25",
+    "due_date": "2027-01-29",
+    "list": "Juniper Bookkeeping"
+  },
+  {
+    "name": "New client onboarding flow",
+    "assignee": "Mei",
+    "time_estimate_hours": 16,
+    "start_date": "2027-01-25",
+    "due_date": "2027-02-05",
+    "list": "Juniper Bookkeeping"
+  },
+  {
+    "name": "Onboarding emails",
+    "assignee": "Grace",
+    "time_estimate_hours": 10,
+    "start_date": "2027-01-18",
+    "due_date": "2027-01-22",
+    "list": "Juniper Bookkeeping"
+  },
+  {
+    "name": "Review with the client",
+    "assignee": "Ana",
+    "time_estimate_hours": 5,
+    "start_date": "2027-02-08",
+    "due_date": "2027-02-12",
+    "list": "Juniper Bookkeeping"
+  },
+  {
+    "name": "Team training",
+    "assignee": "Ana",
+    "time_estimate_hours": 4,
+    "start_date": "2027-02-08",
+    "due_date": "2027-02-12",
+    "list": "Juniper Bookkeeping"
+  },
+  {
+    "name": "Go live",
+    "assignee": "Ana",
+    "time_estimate_hours": 3,
+    "start_date": "2027-02-08",
+    "due_date": "2027-02-12",
+    "list": "Juniper Bookkeeping"
+  }
+]

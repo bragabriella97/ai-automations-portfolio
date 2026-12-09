@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Discovery workshop",
+    "assignee": "Ana",
+    "time_estimate_hours": 6,
+    "start_date": "2027-01-04",
+    "due_date": "2027-01-08",
+    "list": "Saltwater Swim School"
+  },
+  {
+    "name": "Instant enquiry reply",
+    "assignee": "Mei",
+    "time_estimate_hours": 16,
+    "start_date": "2027-01-11",
+    "due_date": "2027-01-22",
+    "list": "Saltwater Swim School"
+  },
+  {
+    "name": "Trial booking sync",
+    "assignee": "Mei",
+    "time_estimate_hours": 8,
+    "start_date": "2027-01-18",
+    "due_date": "2027-01-22",
+    "list": "Saltwater Swim School"
+  },
+  {
+    "name": "Trial lesson landing page",
+    "assignee": "Lucia",
+    "time_estimate_hours": 20,
+    "start_date": "2027-01-11",
+    "due_date": "2027-01-22",
+    "list": "Saltwater Swim School"
+  },
+  {
+    "name": "After the trial emails",
+    "assignee": "Grace",
+    "time_estimate_hours": 10,
+    "start_date": "2027-01-11",
+    "due_date": "2027-01-15",
+    "list": "Saltwater Swim School"
+  },
+  {
+    "name": "Review with the client",
+    "assignee": "Ana",
+    "time_estimate_hours": 5,
+    "start_date": "2027-01-25",
+    "due_date": "2027-01-29",
+    "list": "Saltwater Swim School"
+  },
+  {
+    "name": "Handover for Tom",
+    "assignee": "Ana",
+    "time_estimate_hours": 4,
+    "start_date": "2027-01-25",
+    "due_date": "2027-01-29",
+    "list": "Saltwater Swim School"
+  },
+  {
+    "name": "Go live",
+    "assignee": "Ana",
+    "time_estimate_hours": 3,
+    "start_date": "2027-01-25",
+    "due_date": "2027-01-29",
+    "list": "Saltwater Swim School"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "client": "Juniper Bookkeeping",
+  "contact": "Sarah Mitchell",
+  "email": "sarah@juniperbooks.example",
+  "price": 3600,
+  "currency": "EUR",
+  "proposal_sent": "2026-12-01",
+  "contract_signed": "2026-12-08",
+  "start": "2027-01-04",
+  "launch_wanted": "2027-01-22",
+  "call_notes": "Call w/ Sarah 8 Dec. Bookkeeping firm, Sarah + 2 bookkeepers, 60 small business clients. Everything lives in spreadsheets and email, no CRM. Wants HubSpot (free plan ok) set up with all 60 clients + pipeline for new ones. When a new client signs: automatic onboarding, welcome email, request for documents (bank statements, last year's accounts, ID), reminders until docs arrive, then a task for the bookkeeper. Team needs a training session, they're nervous about the change. Hard date: wants it running before the January tax rush, ideally by 22 Jan. Sarah will export the client spreadsheet. Q: which email does onboarding go from, hers or a shared inbox?"
+}
