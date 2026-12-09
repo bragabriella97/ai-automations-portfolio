@@ -1,32 +1,32 @@
 # 04 · Autonomous Report Builder
 
-Messy meeting notes in. A clear client report out, with decisions, next steps and open questions, waiting for one human approval before it goes anywhere.
+You know those messy notes you write during a client call? You give it those, and it turns them into a clear report for the client: what was decided, the next steps with who does what, and what's still open. Then it waits for your ok before it goes anywhere.
 
 **See it working:** [`output/pending-approval/`](output/pending-approval)
 
 ## The problem
 
-After every client call, someone has to turn rough notes into a proper recap. It happens late or not at all, and next steps get lost.
+After every client call, someone has to turn the rough notes into a proper recap. And let's be honest, it happens late or it doesn't happen at all, and then the next steps get lost.
 
 ## How it works
 
 ```mermaid
 flowchart LR
-    A[Raw notes] --> B[Claude structures them]
+    A[Raw notes] --> B[Claude organises them]
     B --> C[Summary, decisions, tasks with owners, open questions]
-    C --> D[Report saved as draft]
-    D -- person approves --> E[Sent to client]
+    C --> D[Report saved as a draft]
+    D -- a person approves --> E[Sent to the client]
 ```
 
-1. Notes are written however the consultant writes them: abbreviations, typos, half sentences.
-2. Claude returns a validated structure: summary, what we heard, decisions, action items with owner and due date, open questions, next meeting.
-3. The report is rendered and saved in `pending-approval/`. In production the approval step is one click (email link or status change) before the client receives it.
+1. The notes can be written however you write them: abbreviations, typos, half sentences, and so on.
+2. Claude organises them into a format the code checks: summary, what we heard, decisions, tasks with an owner and a date, open questions and the next meeting.
+3. The report is saved in `pending-approval/`. In real use, approving is one click (a link in an email or a status change) before the client gets it.
 
-## Design choices
+## A few things I made sure of
 
 - **Nothing reaches the client without a person.**
-- **Open stays open.** Anything undecided in the notes goes to open questions, never turned into a decision.
-- **Data first, document second.** Action items exist as data, so they can also go straight into a task tool.
+- **If it wasn't decided, it stays open.** Anything still undecided in the notes goes to open questions, it never becomes a decision.
+- **The tasks are data, not just text.** So they can also go straight into your task tool.
 
 ## Run it
 

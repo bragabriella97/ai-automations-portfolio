@@ -1,18 +1,18 @@
 # 06 · Client Lifecycle Engine
 
-From meeting notes to paid invoice. One client list goes in, and every run does the next step for each client: proposal, onboarding, deposit invoice and a payment reminder if a week goes by without payment.
+This one takes care of everything between the first call with a client and the money in your account. You keep one client list, and every time it runs it does the next step for each client: the proposal, the onboarding, the deposit invoice, and a payment reminder if a week goes by and nothing was paid.
 
 **See it working:** [`output/pipeline.md`](output/pipeline.md) · email drafts in [`output/outbox/`](output/outbox)
 
 ## The problem
 
-Between "yes, let's do it" and the first payment there are a dozen small admin tasks: write the proposal, send the welcome email, list who does what, send the invoice, remember to chase it. They are easy to forget and they eat the hours before any billable work starts.
+Between the client saying yes and the first payment, there are a lot of small admin tasks. Write the proposal, send the welcome email, list who does what, send the invoice, remember to chase it... They are so easy to forget, and they eat your hours before you even start the real work.
 
 ## How it works
 
 ```mermaid
 flowchart LR
-    A[Client list] --> B{Stage?}
+    A[Client list] --> B{Which stage?}
     B -- lead --> C[Proposal + cover email]
     B -- signed --> D[Welcome email, kickoff agenda, checklist]
     D --> E[Deposit invoice PDF + email]
@@ -24,19 +24,19 @@ flowchart LR
     C & E & G & H --> K[Outbox: drafts for approval]
 ```
 
-1. Reads [`data/clients.json`](data/clients.json): who the client is, the price, and three dates (first call, signed, paid) that a CRM or e-signature tool would normally fill in.
-2. **Lead:** Claude turns the meeting notes into a proposal and a cover email. The investment section is added by code.
-3. **Signed:** Claude writes the welcome email, the kickoff agenda and the project checklist. Code creates the deposit invoice (50%, due in 7 days) as a PDF, dated the day it is created.
-4. **Invoiced and unpaid:** the day after the due date (a week after the invoice) Claude drafts a light reminder, a week later a clearer one, and then the board says to call.
-5. Writes a pipeline board with every client's stage and next step.
+1. It reads [`data/clients.json`](data/clients.json): who the client is, the price, and three dates (first call, signed, paid) that a CRM or an e-signature tool would normally fill in.
+2. **Lead:** Claude turns the meeting notes into a proposal and a cover email. The price part is added by the code.
+3. **Signed:** Claude writes the welcome email, the kickoff agenda and the project checklist. The code creates the deposit invoice (50%, due in 7 days) as a PDF, with the date of the day it was created.
+4. **Invoiced and not paid:** the day after the due date, Claude drafts a light reminder. A week later, a clearer one. After that, the board tells you to call.
+5. At the end you get a pipeline board with every client, their stage and the next step.
 
-## Design choices
+## A few things I made sure of
 
-- **Code owns the numbers.** Prices, deposits, due dates and invoice numbers are calculated in Python. Claude only writes the words, so it can never get an amount wrong.
-- **Memory between runs.** `output/state.json` remembers what was already done, so a proposal or a reminder is never created twice.
-- **Nothing is sent.** Every email is a draft in `outbox/` until a person approves it.
-- **The proposal says what, never how.** It describes the result for the client, not a recipe they could follow alone.
-- **Reminders escalate kindly.** Two emails, then a human call, never an endless chase.
+- **The numbers are done by code, never by the AI.** Prices, deposits, due dates and invoice numbers are all calculated in Python, and Claude only writes the words. So it can never get an amount wrong.
+- **It remembers what it already did.** `output/state.json` keeps track, so it never creates the same proposal or reminder twice.
+- **Nothing is sent.** Every email is a draft in `outbox/` until you approve it.
+- **The proposal says what you'll get, not how to do it.** It describes the result for the client, never a recipe they could follow alone.
+- **The reminders stay kind.** Two emails and then a call, never an endless chase.
 
 ## Run it
 
@@ -45,4 +45,4 @@ python 06-client-lifecycle/run.py
 TODAY=2026-11-27 python 06-client-lifecycle/run.py   # pretend it is another day
 ```
 
-The sample output comes from four runs on 2026-11-05, 11-13, 11-20 and 11-23, so every stage is visible. The clients are fictional. Bloom Bakery and Maia Yoga reuse the meeting notes from [04 · Report Builder](../04-report-builder), so the two automations connect: the report goes to the client, and the proposal comes next.
+The sample output comes from four runs (05, 13, 20 and 23 Nov 2026), so you can see every stage. The clients are fictional. Bloom Bakery and Maia Yoga use the same meeting notes as [04 · Report Builder](../04-report-builder), so the two automations connect: the report goes to the client, and then the proposal comes next.

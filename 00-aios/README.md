@@ -1,46 +1,41 @@
-# 00 · AIOS, an AI Operating System for a small business
+# 00 · AIOS, an AI Operating System for your business
 
-One place where the owner asks for anything about her business, in her own words, and the work gets done.
+I don't know if you are familiar with an AIOS, but it's basically a second brain for your business. Long story short, it's an AI that knows how your business works: your clients, your prices, your team, what you decided last week, and so on.
 
-It knows how the business works, remembers every decision, runs the repetitive work with one command, and gets better every time she corrects it.
+And here is the biggest difference from just talking to AI in a normal chat. In a chat, every time you open a new conversation you start from zero and explain everything again. This one learns how you do your tasks, and then it does them exactly the way you would do them yourself. So you just ask, in your own words, and it gets done your way.
 
-**Three things it is not:**
-
-- **Not a new app.** Nothing to install, no new interface, no new password.
-- **Not a chatbot.** It runs the processes of one specific business.
-- **Not mine.** It lives on the owner's computer and belongs to her. If she never talks to me again, it keeps working.
-
-This is the system that brings the other automations in this repository together: inbox, reports, client lifecycle and outreach, run from one place and set up around how one person actually works.
+It's also where the other automations in this portfolio come together, so the inbox, the reports, the client process, the outreach and etc. all live in one place.
 
 ## See it working
 
-The examples follow **Lumen Skin Studio**, a fictional skincare business: two studios, seven people, about 100 bookings a week, and an owner who reads everything on her phone between clients.
+I can't show real client data here, so the examples follow a fictional business: Lumen Skin Studio, a skincare business with two studios and seven people, run by Clara, who reads everything on her phone between clients.
 
-| Example | What it shows |
+| Example | What you'll see |
 |---|---|
-| [What you can ask](output/what-you-can-ask.md) | Eight real questions from a normal week, and the answers |
-| [Morning inbox](output/morning-inbox.md) | 7 emails sorted, 2 reply drafts, 3 decisions for the owner |
-| [Weekly report](output/weekly-report.md) | Monday numbers for both studios, side by side |
-| [How it learns](output/how-it-learns.md) | One correction on Monday, applied by itself a week later |
+| [What you can ask](output/what-you-can-ask.md) | Eight questions from a normal week (can I take Friday off, why is one studio down this month...) and what it answers |
+| [Morning inbox](output/morning-inbox.md) | Clara opens her laptop and her emails are already sorted: what can wait, two replies already written and waiting for her ok, and the three things only she can decide |
+| [Weekly report](output/weekly-report.md) | Every Monday, the numbers of both studios side by side, without anyone building a spreadsheet |
+| [How it learns](output/how-it-learns.md) | On Monday she corrects one thing, and a week later it gets it right by itself |
 
-## How it feels to use
+## How it works day to day
 
 ```mermaid
 flowchart LR
-    A[She asks,<br/>in her words] --> B[AIOS knows the business<br/>and what was decided]
-    B --> C[Drafts and a short list<br/>of what needs her]
-    C --> D[She approves<br/>or corrects]
+    A[You ask,<br/>in your own words] --> B[It already knows the business<br/>and what was decided]
+    B --> C[The work gets done, and you get<br/>a short list of what needs you]
+    C --> D[You approve<br/>or correct]
     D -- correction --> B
 ```
 
-- **One command per process.** "Morning inbox", "weekly report", "check stock".
-- **Memory of every decision**, with the date.
-- **Her records stay in her tools.** Gmail, her calendar, her sheets.
-- **Drafts, never sends.** She always has the last word.
-- **Clear limits.** It never sets a price, never decides for her team, never invents a fact. When something is missing, it says so.
+- **The tasks you do all the time become one word.** Morning inbox, weekly report, check stock... and it does the whole task, step by step, the way you taught it.
+- **It remembers every decision**, with the date, so nothing gets lost in a chat from three weeks ago.
+- **It works with the tools you already use**, like Gmail, your calendar and your sheets. Nothing new to learn.
+- **Nothing goes out without your ok.** It writes the drafts and you decide what gets sent.
+- **It also has limits.** It never sets a price, never decides for your team and never makes up a fact. If something is missing, it just tells you.
+- **It's yours.** It's set up on your computer, so it keeps working after the project ends.
 
 ## About this folder
 
-Each AIOS is built and configured for one client. The method and the folder structure behind it are not published here. What is shown are the results, on fictional data.
+Every AIOS is built for one business, around how that person actually works. So what you see here are the results, with fictional data. The method behind it is not published here.
 
-Interested in one for your business? [automationlogics.com](https://www.automationlogics.com)
+Want one for your business? [automationlogics.com](https://www.automationlogics.com)
