@@ -36,6 +36,7 @@
     "currency": "EUR",
     "met_on": "2026-10-30",
     "signed_on": "2026-11-05",
-    "paid_on": ""
+    "paid_on": "",
+    "received": ["Workshop dates, prices and deposit amount", "Access to Stripe"]
   }
 ]

@@ -26,8 +26,8 @@ flowchart LR
 
 1. It reads [`data/clients.json`](data/clients.json): who the client is, the price, and three dates (first call, signed, paid) that a CRM or an e-signature tool would normally fill in.
 2. **Lead:** Claude turns the meeting notes into a proposal and a cover email. The price part is added by the code.
-3. **Signed:** Claude writes the welcome email, the kickoff agenda and the project checklist. The code creates the deposit invoice (50%, due in 7 days) as a PDF, with the date of the day it was created.
-4. **Invoiced and not paid:** the day after the due date, Claude drafts a light reminder. A week later, a clearer one. After that, the board tells you to call.
+3. **Signed:** Claude writes the welcome email, the kickoff agenda and the project checklist. The welcome email ends with a checklist of what we need from the client (each access, each piece of information), with dates set by code. The code creates the deposit invoice (50%, due in 7 days) as a PDF, with the date of the day it was created.
+4. **Invoiced and not paid:** the day after the due date, Claude drafts a light reminder. A week later, a clearer one. After that, the board tells you to call. Each reminder thanks the client for what she already sent and asks only for what is still missing (the `received` list in `clients.json`, which an inbox agent would fill from her replies).
 5. At the end you get a pipeline board with every client, their stage and the next step.
 
 ## A few things I made sure of

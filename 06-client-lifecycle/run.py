@@ -2,8 +2,10 @@
 
 Every run looks at where each client is and does only the next step:
   lead (met)     -> proposal + cover email
-  signed         -> welcome email, kickoff agenda, project checklist, deposit invoice (PDF) + invoice email
-  invoice unpaid -> friendly reminder the day after it is due, a second one a week later, then a flag to call
+  signed         -> welcome email with what we need from the client, kickoff agenda, project checklist,
+                    deposit invoice (PDF) + invoice email
+  invoice unpaid -> friendly reminder the day after it is due, a second one a week later, then a flag to call.
+                    Each reminder also asks only for what the client still has not sent.
   paid           -> nothing to chase
 Dates, amounts and invoice numbers are decided by code. Claude only writes the words.
 Nothing is sent: every email lands in output/outbox/ as a draft for approval.
@@ -48,12 +50,19 @@ Do not write prices or payment terms, the system adds them."""
 ONBOARDING_SYSTEM = VOICE + """
 The client just signed. Write the welcome email, the kickoff agenda and the project checklist.
 Checklist owners are "client" or "us". due_in_days counts from the signing date.
+In needs_from_client, list every piece of information or access the client must send us, one item each
+(one line per tool access).
+The welcome email comes in two parts: welcome_intro (greeting and what comes next) and welcome_closing
+(the last line before the signature). The system puts the list of what we need between them and adds the
+signature, so do not repeat that list in the intro.
 Also write the email that goes with the deposit invoice, using the invoice facts exactly as given."""
 
 REMINDER_SYSTEM = VOICE + """
 Write a payment reminder for an unpaid invoice, using the invoice facts exactly as given.
 First reminder: light and friendly, assume it slipped through.
-Second reminder: still kind, a little clearer, and offer to help if something is wrong."""
+Second reminder: still kind, a little clearer, and offer to help if something is wrong.
+If the facts say what the client already sent and what is still missing, thank them for what arrived
+and ask only for what is missing, in one short line."""
 
 
 class Proposal(BaseModel):
@@ -74,9 +83,16 @@ class Task(BaseModel):
     due_in_days: int
 
 
+class Need(BaseModel):
+    item: str
+    due_in_days: int
+
+
 class Onboarding(BaseModel):
     welcome_subject: str
-    welcome_body: str
+    welcome_intro: str
+    welcome_closing: str
+    needs_from_client: list[Need]
     kickoff_agenda: list[str]
     checklist: list[Task]
     invoice_subject: str
@@ -95,6 +111,22 @@ def happened(s: str) -> date | None:
 
 def money(amount: float, currency: str) -> str:
     return f"{amount:,.2f} {currency}"
+
+
+def short_date(d: date) -> str:
+    return f"{d:%b} {d.day}"
+
+
+def needs_block(needs: list[dict]) -> str:
+    """The 'what we need from you' checklist. Built by code, so dates never come from the AI."""
+    dates = {n["due"] for n in needs}
+    if len(dates) == 1:
+        head = f"**What we need from you by {short_date(date.fromisoformat(dates.pop()))}:**"
+        items = [f"- [ ] {n['item']}" for n in needs]
+    else:
+        head = "**What we need from you:**"
+        items = [f"- [ ] {n['item']} (by {short_date(date.fromisoformat(n['due']))})" for n in needs]
+    return "\n".join([head, *items])
 
 
 def draft(kind: str, client: dict, subject: str, body: str, attachment: str = "") -> str:
@@ -203,9 +235,12 @@ def do_onboarding(c: dict, notes: str, st: dict, state: dict) -> None:
     write(OUT / c["id"] / "onboarding.md", "\n".join(doc))
     pdf_name = f"invoice-{inv['number']}.pdf"
     invoice_pdf(OUT / c["id"] / pdf_name, c, inv)
-    draft("welcome", c, o.welcome_subject, o.welcome_body)
+    needs = [{"item": n.item, "due": (signed + timedelta(days=n.due_in_days)).isoformat()} for n in o.needs_from_client]
+    welcome = "\n\n".join([o.welcome_intro, needs_block(needs), o.welcome_closing, SENDER])
+    draft("welcome", c, o.welcome_subject, welcome)
     draft("invoice", c, o.invoice_subject, o.invoice_body, pdf_name)
     st["onboarded"] = TODAY.isoformat()
+    st["needs"] = needs
     st["invoice"] = inv
     st.setdefault("reminders", [])
 
@@ -216,6 +251,12 @@ def do_reminder(c: dict, st: dict, n: int, days: int) -> None:
         f"Client: {c['company']} ({c['contact']})\nInvoice: {inv['number']}, {money(inv['amount'], c['currency'])}\n"
         f"Issued {inv['issued']}, due {inv['due']}, still unpaid {days} day(s) after the due date.\nThis is reminder number {n}."
     )
+    # "received" is what the client already sent. In a real setup an inbox agent fills it from her replies.
+    received = c.get("received", [])
+    missing = [x["item"] for x in st.get("needs", []) if x["item"] not in received]
+    if received or missing:
+        facts += f"\nAlready sent by the client: {', '.join(received) or 'nothing yet'}"
+        facts += f"\nStill missing from the client: {', '.join(missing) or 'nothing'}"
     e = ask(REMINDER_SYSTEM, facts, Email)
     draft(f"reminder-{n}", c, e.subject, e.body)
     st["reminders"].append(TODAY.isoformat())
